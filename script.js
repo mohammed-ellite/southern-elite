@@ -1,0 +1,1 @@
+let currentLang='ar';function toggleLang(){currentLang=currentLang==='ar'?'en':'ar';document.documentElement.lang=currentLang;document.documentElement.dir=currentLang==='ar'?'rtl':'ltr';document.querySelector('.lang').textContent=currentLang==='ar'?'EN':'AR';document.querySelectorAll('[data-ar]').forEach(el=>{el.textContent=el.dataset[currentLang];});}
